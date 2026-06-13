@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "amount": 334322.0,
+    "category": "food bill",
+    "description": "monthly hostel food",
+    "date": "2026-06-13"
+  },
+  {
+    "id": 2,
+    "amount": 43463.0,
+    "category": "bahr food",
+    "description": "nothing",
+    "date": "2026-06-13"
+  }
+]
